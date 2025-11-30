@@ -1,0 +1,74 @@
+# ===================================================================
+# General files and directories to ignore for any project
+# ===================================================================
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Heaps, dumps, and crash logs
+hs_err_pid*
+*.hprof
+*.mdmp
+
+# ===================================================================
+# Build tool specific ignores
+# ===================================================================
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# Gradle (giữ lại phòng trường hợp sau này chuyển đổi)
+.gradle
+/build/
+
+# ===================================================================
+# IDE specific ignores
+# ===================================================================
+
+# IntelliJ
+# Bỏ qua toàn bộ thư mục .idea, nhưng giữ lại một số tệp cấu hình
+# quan trọng có thể được chia sẻ trong team (ví dụ: run configurations, code styles).
+.idea/*
+
+# Giữ lại (không bỏ qua) các tệp cấu hình có thể chia sẻ
+!.idea/runConfigurations/
+!.idea/misc.xml
+!.idea/vcs.xml
+!.idea/encodings.xml
+!.idea/compiler.xml
+
+# Bỏ qua các tệp module của IntelliJ
+*.iml
+
+# VS Code
+.vscode/
+
+# ===================================================================
+# OS specific ignores
+# ===================================================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
