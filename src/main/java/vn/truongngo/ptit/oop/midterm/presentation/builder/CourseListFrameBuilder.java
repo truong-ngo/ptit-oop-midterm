@@ -34,22 +34,22 @@ public class CourseListFrameBuilder {
 
     private JPanel createSearchPanel() {
         JPanel mainPanel = new JPanel(new BorderLayout(20, 5));
-        mainPanel.setBorder(new TitledBorder("Tìm kiếm và Chức năng"));
+        mainPanel.setBorder(new TitledBorder(GuiConfig.SEARCH_PANEL_TITLE));
 
         JPanel searchFormPanel = new JPanel(new GridBagLayout());
         GridBagConstraints gbc = new GridBagConstraints();
-        gbc.insets = new Insets(5, 5, 5, 5);
+        gbc.insets = GuiConfig.LABEL_INSETS;
         gbc.anchor = GridBagConstraints.WEST;
 
         gbc.gridx = 0; gbc.gridy = 0;
-        searchFormPanel.add(new JLabel("Tên khóa học:"), gbc);
+        searchFormPanel.add(new JLabel(GuiConfig.LABEL_NAME), gbc);
         gbc.gridx = 1;
         JTextField txtNameFilter = new JTextField(15);
         frame.setTxtNameFilter(txtNameFilter);
         searchFormPanel.add(txtNameFilter, gbc);
 
         gbc.gridx = 2;
-        searchFormPanel.add(new JLabel("Mã khóa học:"), gbc);
+        searchFormPanel.add(new JLabel(GuiConfig.LABEL_CODE), gbc);
         gbc.gridx = 3;
         JTextField txtCodeFilter = new JTextField(15);
         frame.setTxtCodeFilter(txtCodeFilter);
@@ -57,14 +57,14 @@ public class CourseListFrameBuilder {
 
         gbc.gridy = 1;
         gbc.gridx = 0;
-        searchFormPanel.add(new JLabel("Học phí từ:"), gbc);
+        searchFormPanel.add(new JLabel(GuiConfig.LABEL_FEE_FROM), gbc);
         gbc.gridx = 1;
         JTextField txtMinFeeFilter = new JTextField(15);
         frame.setTxtMinFeeFilter(txtMinFeeFilter);
         searchFormPanel.add(txtMinFeeFilter, gbc);
 
         gbc.gridx = 2;
-        searchFormPanel.add(new JLabel("đến:"), gbc);
+        searchFormPanel.add(new JLabel(GuiConfig.LABEL_FEE_TO), gbc);
         gbc.gridx = 3;
         JTextField txtMaxFeeFilter = new JTextField(15);
         frame.setTxtMaxFeeFilter(txtMaxFeeFilter);
@@ -76,8 +76,8 @@ public class CourseListFrameBuilder {
         gbc.anchor = GridBagConstraints.CENTER;
 
         JPanel searchButtonPanel = new JPanel(new FlowLayout(FlowLayout.CENTER));
-        JButton btnSearch = new JButton("Tìm kiếm");
-        JButton btnClearSearch = new JButton("Xóa bộ lọc");
+        JButton btnSearch = new JButton(GuiConfig.BUTTON_SEARCH);
+        JButton btnClearSearch = new JButton(GuiConfig.BUTTON_CLEAR_FILTER);
         btnSearch.addActionListener(e -> frame.handleSearch());
         btnClearSearch.addActionListener(e -> frame.handleClearSearch());
         searchButtonPanel.add(btnSearch);

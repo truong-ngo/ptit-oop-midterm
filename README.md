@@ -4,7 +4,7 @@
 
 ## Mã nguồn
 
--   **GitHub Repository:** [Link đến kho chứa của bạn](LINK_DEN_KHO_CHUA_CUA_BAN)
+-   **GitHub Repository:** [https://github.com/truong-ngo/ptit-oop-midterm.git](https://github.com/truong-ngo/ptit-oop-midterm.git)
 
 ## Tính năng chính
 

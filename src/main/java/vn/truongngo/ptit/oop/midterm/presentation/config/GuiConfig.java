@@ -26,12 +26,15 @@ public final class GuiConfig {
     public static final String EDIT_DIALOG_TITLE = "Chỉnh sửa khóa học";
     public static final String CONFIRM_DIALOG_TITLE = "Xác nhận";
     public static final String ERROR_DIALOG_TITLE = "Lỗi";
+    public static final String SEARCH_PANEL_TITLE = "Tìm kiếm và chức năng";
 
     // Label
     public static final String LABEL_ID = "Id:";
     public static final String LABEL_CODE = "Mã khóa học:";
     public static final String LABEL_NAME = "Tên khóa học:";
     public static final String LABEL_FEE = "Học phí:";
+    public static final String LABEL_FEE_FROM = "Học phí từ:";
+    public static final String LABEL_FEE_TO = "đến:";
     public static final String LABEL_DURATION = "Thời lượng (giờ):";
     public static final String LABEL_DESCRIPTION = "Mô tả:";
     public static final String LABEL_CREATOR = "Người tạo:";
@@ -44,6 +47,8 @@ public final class GuiConfig {
     public static final String BUTTON_SAVE = "Lưu";
     public static final String BUTTON_CANCEL = "Hủy";
     public static final String BUTTON_RESET = "Reset";
+    public static final String BUTTON_SEARCH = "Tìm kiếm";
+    public static final String BUTTON_CLEAR_FILTER = "Xóa bộ lọc";
 
     // Message
     public static final String MSG_ADD_SUCCESS = "Thêm khóa học thành công!";
