@@ -21,7 +21,6 @@
 Dự án được tổ chức theo kiến trúc nhiều lớp (multi-layer) và áp dụng các mẫu thiết kế (Design Patterns) như Builder, Singleton, và custom TableModel để giúp mã nguồn trở nên sạch sẽ, dễ bảo trì và mở rộng.
 
 ```
-G:/Education-Course/PTIT/Java/OOP/n01
 ├── .idea/         # Thư mục cấu hình của IntelliJ
 ├── src
 │   └── main
@@ -45,7 +44,7 @@ G:/Education-Course/PTIT/Java/OOP/n01
 │       │                       │   ├── layer             # Các lớp giao diện chính (JFrame, JDialog)
 │       │                       │   └── table             # Các lớp tùy chỉnh cho JTable (TableModel, CellRenderer, CellEditor)
 │       │                       ├── service               # Tầng nghiệp vụ (Business Logic Layer)
-│       │                       └── utils                 # Các lớp tiện ích (ví dụ: StringUtils)
+│       │                       └── utils                 # Các lớp tiện ích (ví dụ: Utils)
 │       └── resources/                                    # Chứa các tệp tài nguyên như script SQL, file cấu hình
 ├── .gitignore     # Các tệp và thư mục được Git bỏ qua
 ├── pom.xml        # Tệp cấu hình của Maven
@@ -112,7 +111,7 @@ INSERT INTO course (code, name, fee, duration, description, creator) VALUES
 1.  **Cơ sở dữ liệu:**
     *   Cài đặt MySQL Server.
     *   Chạy đoạn script SQL ở trên để tạo cơ sở dữ liệu và bảng.
-    *   Mở tệp `ConnectionPool.java` trong package `persistence.jdbc` và **cập nhật lại thông tin kết nối** (URL, username, password) cho phù hợp với cấu hình MySQL của bạn.
+    *   Mở tệp `DatabaseConfig.java` trong package `persistence.jdbc` và **cập nhật lại thông tin kết nối** (URL, username, password) cho phù hợp với cấu hình MySQL của bạn.
 
 2.  **Build dự án:**
     *   Mở dự án bằng IntelliJ IDEA.
